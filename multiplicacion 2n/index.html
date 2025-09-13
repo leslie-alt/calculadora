@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Calculadora</title>
+	<link rel="stylesheet" type="text/css" href="css/styles.css">
+	<script src="js/multiplicacion.js" defer></script>
+</head>
+<body>
+	<div class="input-group mb-3">
+		<h1>Calculadora</h1>
+		<form method="post" id="calculadora">
+			<label>Numero 1: 
+				<input type="number" name="num1" id="num1" required>
+			</label>
+			<br><br>
+			<label>Numero 2: 
+				<input type="number" name="num2" id="num2" required>
+			</label>
+			<br><br><br>
+			<p>El resultado es:</p>
+			<span id="resultado">...</span>
+			<br><br>
+			<button class="btn btn-primary" type="submit">Calcular</button>
+		</form>
+	</div>
+</body>
+</html>
